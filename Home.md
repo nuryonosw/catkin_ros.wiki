@@ -12,7 +12,7 @@ Do above three times(for three different terminals)
 
 Do above three times(for three diffrent terminals)
 
-`roslaunch mvp_grasping wrist_realsense.launch'
+`roslaunch mvp_grasping wrist_realsense.launch`
 
 `rosrun ggrasp ggrasp_predict_rt.py`
 
